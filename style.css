@@ -67,9 +67,9 @@ button,input,select,textarea{font:inherit}
 .product-photo:after{content:"";position:absolute;inset:0;background:rgba(7,27,51,.04);transition:background .25s}
 .product-card:hover .product-photo:after{background:rgba(7,27,51,.14)}
 .product-photo span{position:absolute;z-index:2;left:20px;bottom:18px;color:white;font-size:9px;font-weight:800;letter-spacing:.17em}
-.chimney{background-image:url('https://glenindia.com/cdn/shop/products/GlenAutoCleanChimney6063SS60cm1200m3hwithMotionSensor_700x700.jpg?v=1631701493');background-position:center 52%;background-size:contain;background-repeat:no-repeat;background-color:#f7f8fa}
-.purifier{background-image:url('https://static-data2.manualslib.com/product-images/343/950347/pureit-ultima-ro-uv-water-filtration-systems.jpg');background-position:center;background-size:contain;background-repeat:no-repeat;background-color:#f7f8fa}
-.geyser{background-image:url('https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=1400&q=90');background-position:center 42%;background-size:cover}
+.chimney{background-image:url('https://kutchinachimneys.in/cdn/shop/files/Chimney_Vega-60-600x600.jpg?v=1710509258&width=1445');background-position:center;background-size:contain;background-repeat:no-repeat;background-color:#f7f8fa}
+.purifier{background-image:url('https://www.eurekaforbes.com/cms/assets/prod/thumbnail_aquaguard_neo_water_purifier_front_282802b0a9.png');background-position:center;background-size:contain;background-repeat:no-repeat;background-color:#f7f8fa}
+.geyser{background-image:url('https://www.bajajelectricals.com/cdn/shop/files/B0CH9V2D6S_MAIN_jpg.jpg?v=1749013669&width=1214');background-position:center;background-size:contain;background-repeat:no-repeat;background-color:#f7f8fa}
 .product-info{padding:27px 25px 25px}
 .product-info h3{font:800 22px Manrope;color:var(--navy);margin:0 0 9px;letter-spacing:-.035em}
 .product-info p{font-size:12px;color:var(--muted);line-height:1.8;min-height:43px}
